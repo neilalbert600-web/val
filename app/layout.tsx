@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import { inject } from "@vercel/analytics";
-
-inject();
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "My App",
@@ -17,6 +15,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         {children}
+        <Analytics />
       </body>
     </html>
   );
